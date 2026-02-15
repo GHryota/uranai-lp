@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>夜、誰かに話を聞いてほしくなったら ─ 匿名で使える占い相談6選｜凛 -rin-</title>
+<meta name="description" content="失恋・復縁・片想い…ひとりで抱えていませんか。匿名で使える占い相談サービスを、占い師・凛が厳選しました。">
+<style>
+/* ============ Reset & Base ============ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Georgia","serif";
+  background:#f8f7f4;
+  color:#3d3a4a;
+  line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:#6d5acd;text-decoration:none;transition:color .2s}
+a:hover{color:#8b5cf6}
+img{max-width:100%;display:block}
+
+/* ============ Layout ============ */
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+section{padding:72px 0}
+
+/* ============ First View ============ */
+.fv{
+  min-height:100vh;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(139,92,246,.07) 0%,transparent 60%),
+    linear-gradient(180deg,#f0eef5 0%,#f8f7f4 100%);
+  padding:48px 24px;
+}
+.fv-inner{max-width:600px}
+.fv-label{
+  display:inline-block;
+  font-size:.75rem;letter-spacing:.15em;
+  color:#7c6bc4;
+  border:1px solid rgba(124,107,196,.3);
+  border-radius:100px;
+  padding:6px 20px;margin-bottom:28px;
+}
+.fv h1{
+  font-size:clamp(1.5rem,5vw,2.2rem);
+  font-weight:400;
+  color:#2d2840;
+  line-height:1.6;
+  margin-bottom:24px;
+}
+.fv h1 em{font-style:normal;color:#7c6bc4}
+.fv-sub{font-size:.95rem;color:#6b6780;margin-bottom:40px;line-height:1.8}
+.fv-badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.fv-badges span{
+  font-size:.78rem;
+  background:rgba(124,107,196,.08);
+  border:1px solid rgba(124,107,196,.18);
+  color:#6d5acd;
+  border-radius:100px;padding:6px 16px;
+}
+.scroll-hint{font-size:.8rem;color:#a09cad;letter-spacing:.1em}
+.scroll-hint::after{content:"";display:block;width:1px;height:40px;background:linear-gradient(#a09cad,transparent);margin:12px auto 0}
+
+/* ============ Story (失敗談) ============ */
+.story{
+  background:#fff;
+  border-left:3px solid #c4b5fd;
+  border-radius:0 16px 16px 0;
+  padding:36px 32px;
+  margin:0 0 8px;
+  box-shadow:0 2px 16px rgba(0,0,0,.04);
+}
+.story-label{
+  font-size:.72rem;letter-spacing:.12em;color:#7c6bc4;
+  margin-bottom:12px;display:block;
+}
+.story p{font-size:.92rem;line-height:2;color:#55516a}
+.story p+p{margin-top:16px}
+.story strong{color:#6d5acd;font-weight:500}
+
+/* ============ Section Headings ============ */
+.sec-head{text-align:center;margin-bottom:48px}
+.sec-head h2{
+  font-size:clamp(1.2rem,3.5vw,1.6rem);
+  font-weight:400;color:#2d2840;
+  margin-bottom:12px;
+}
+.sec-head p{font-size:.88rem;color:#8a869a}
+
+/* ============ Type Guide ============ */
+.type-guide{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:16px;margin-bottom:8px;
+}
+.type-card{
+  background:#fff;
+  border:1px solid #eae8f0;
+  border-radius:16px;padding:24px;
+  text-align:center;
+  box-shadow:0 1px 8px rgba(0,0,0,.03);
+}
+.type-card .icon{font-size:1.6rem;margin-bottom:10px;display:block}
+.type-card h3{font-size:.92rem;color:#2d2840;font-weight:400;margin-bottom:8px}
+.type-card p{font-size:.8rem;color:#8a869a;line-height:1.7}
+
+/* ============ Service Cards ============ */
+.card{
+  background:#fff;
+  border:1px solid #eae8f0;
+  border-radius:20px;
+  padding:36px 32px;
+  margin-bottom:24px;
+  position:relative;
+  transition:border-color .3s,box-shadow .3s;
+  box-shadow:0 2px 12px rgba(0,0,0,.03);
+}
+.card:hover{border-color:#c4b5fd;box-shadow:0 4px 20px rgba(124,107,196,.1)}
+.card.pick{
+  border-color:#c4b5fd;
+  background:linear-gradient(135deg,rgba(124,107,196,.04),rgba(196,181,253,.04));
+  box-shadow:0 4px 24px rgba(124,107,196,.1);
+}
+.card-badge{
+  position:absolute;top:-12px;left:24px;
+  font-size:.7rem;letter-spacing:.1em;
+  background:linear-gradient(135deg,#7c6bc4,#8b5cf6);
+  color:#fff;border-radius:100px;
+  padding:5px 18px;
+}
+.card-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.card-head h3{font-size:1.15rem;color:#2d2840;font-weight:500}
+.card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.card-tags span{
+  font-size:.68rem;
+  background:rgba(124,107,196,.08);color:#6d5acd;
+  border-radius:6px;padding:3px 10px;
+}
+.card-price{font-size:.85rem;color:#6d5acd;margin-bottom:4px}
+.card-bonus{
+  display:inline-block;
+  font-size:.78rem;
+  background:rgba(124,107,196,.1);color:#6d5acd;
+  border-radius:8px;padding:5px 14px;
+  margin-bottom:18px;font-weight:500;
+}
+.card ul{list-style:none;margin-bottom:20px}
+.card ul li{
+  font-size:.88rem;color:#55516a;
+  padding:4px 0 4px 20px;
+  position:relative;
+}
+.card ul li::before{
+  content:"";position:absolute;left:0;top:13px;
+  width:6px;height:6px;border-radius:50%;
+  background:#c4b5fd;
+}
+.rin-comment{
+  font-size:.85rem;color:#8a869a;
+  font-style:italic;
+  border-top:1px solid #eae8f0;
+  padding-top:16px;margin-bottom:20px;
+  line-height:1.85;
+}
+.rin-comment::before{content:"凛より ─ ";color:#7c6bc4;font-style:normal;font-size:.75rem}
+.cta-btn{
+  display:inline-block;
+  background:linear-gradient(135deg,#7c6bc4,#8b5cf6);
+  color:#fff;
+  font-family:inherit;font-size:.9rem;
+  border:none;border-radius:12px;
+  padding:14px 36px;
+  cursor:pointer;
+  transition:transform .15s,box-shadow .3s;
+  text-align:center;
+}
+.cta-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 24px rgba(124,107,196,.25);
+  color:#fff;
+}
+.cta-btn-sm{
+  display:inline-block;
+  background:linear-gradient(135deg,#7c6bc4,#8b5cf6);
+  color:#fff;
+  font-family:inherit;font-size:.76rem;
+  border:none;border-radius:8px;
+  padding:8px 18px;
+  cursor:pointer;
+  transition:transform .15s,box-shadow .3s;
+  text-align:center;
+  white-space:nowrap;
+}
+.cta-btn-sm:hover{
+  transform:translateY(-1px);
+  box-shadow:0 4px 16px rgba(124,107,196,.25);
+  color:#fff;
+}
+
+/* ============ Compare Cards ============ */
+.compare-grid{display:flex;flex-direction:column;gap:16px}
+.cmp-card{
+  background:#fff;
+  border:1px solid #eae8f0;
+  border-radius:16px;
+  padding:24px 28px;
+  display:grid;
+  grid-template-columns:1fr auto;
+  grid-template-rows:auto auto auto;
+  gap:4px 20px;
+  align-items:center;
+  box-shadow:0 1px 8px rgba(0,0,0,.03);
+  transition:border-color .3s,box-shadow .3s;
+}
+.cmp-card:hover{border-color:#c4b5fd;box-shadow:0 4px 20px rgba(124,107,196,.08)}
+.cmp-card.cmp-pick{border-color:#c4b5fd;background:linear-gradient(135deg,rgba(124,107,196,.03),rgba(196,181,253,.03))}
+.cmp-name{
+  font-size:1.05rem;color:#2d2840;font-weight:500;
+  grid-column:1;grid-row:1;
+  display:flex;align-items:center;gap:8px;
+}
+.cmp-name .cmp-rec{
+  font-size:.6rem;
+  background:linear-gradient(135deg,#7c6bc4,#8b5cf6);
+  color:#fff;border-radius:100px;
+  padding:2px 10px;font-weight:400;letter-spacing:.05em;
+}
+.cmp-details{
+  grid-column:1;grid-row:2;
+  display:flex;flex-wrap:wrap;gap:6px 16px;
+  margin-top:4px;
+}
+.cmp-detail{font-size:.8rem;color:#6b6780}
+.cmp-detail strong{color:#6d5acd;font-weight:500}
+.cmp-for{
+  grid-column:1;grid-row:3;
+  font-size:.8rem;color:#8a869a;
+  margin-top:6px;
+}
+.cmp-action{
+  grid-column:2;grid-row:1 / 4;
+  display:flex;align-items:center;
+}
+@media(max-width:560px){
+  .cmp-card{grid-template-columns:1fr;gap:8px 0}
+  .cmp-action{grid-column:1;grid-row:4;margin-top:12px;justify-content:flex-start}
+}
+
+/* ============ Closing ============ */
+.closing{text-align:center;padding:80px 0 48px}
+.closing p{
+  font-size:1rem;color:#55516a;
+  line-height:2.1;
+  max-width:480px;margin:0 auto;
+}
+.closing .sig{
+  margin-top:32px;
+  font-size:.9rem;color:#7c6bc4;
+  letter-spacing:.1em;
+}
+
+/* ============ Footer ============ */
+footer{
+  text-align:center;
+  padding:32px 24px 48px;
+  border-top:1px solid #eae8f0;
+}
+footer .sns{display:flex;gap:20px;justify-content:center;margin-bottom:16px}
+footer .sns a{font-size:.85rem;color:#a09cad}
+footer .sns a:hover{color:#7c6bc4}
+footer .disclaimer{font-size:.7rem;color:#a09cad;line-height:1.7;max-width:500px;margin:0 auto}
+
+/* ============ Utility ============ */
+.mt-s{margin-top:24px}
+.mt-m{margin-top:48px}
+.mb-m{margin-bottom:48px}
+.text-center{text-align:center}
+.divider{
+  width:40px;height:1px;
+  background:rgba(124,107,196,.3);
+  margin:48px auto;
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== FIRST VIEW ==================== -->
+<section class="fv">
+  <div class="fv-inner">
+    <span class="fv-label">凛 -rin- が選んだ占い相談</span>
+    <h1>誰かに<em>話を聞いてほしく</em>なったら</h1>
+    <p class="fv-sub">
+      失恋、復縁、片想い、誰にも言えない気持ち。<br>
+      ひとりで抱えているなら、匿名で使える占い相談があります。
+    </p>
+    <div class="fv-badges">
+      <span>すべて匿名OK</span>
+      <span>初回無料あり</span>
+      <span>電話 / チャット対応</span>
+    </div>
+    <div class="scroll-hint">scroll</div>
+  </div>
+</section>
+
+<!-- ==================== STORY 1 ==================== -->
+<section>
+  <div class="wrap">
+    <div class="story">
+      <span class="story-label">凛のはなし ─ ひとりで抱え込んだ夜のこと</span>
+      <p>
+        28歳のとき、3年付き合った人と別れました。<br>
+        理由はすれ違い。お互いに悪いところがあったと、今なら分かります。
+      </p>
+      <p>
+        でも当時の私は、毎晩ひとりで泣いていました。<br>
+        友達に「大丈夫？」と聞かれても「大丈夫だよ」と笑って、<br>
+        家に帰ってから崩れるように布団に入る日が続いて。
+      </p>
+      <p>
+        心配させたくなかった。弱い自分を見せたくなかった。<br>
+        でも本当は、<strong>誰かに「つらいね」って言ってほしかっただけ</strong>だったと思います。
+      </p>
+      <p>
+        あの頃、匿名で気持ちを話せる場所を知っていたら。<br>
+        もう少し早く、楽になれていたかもしれません。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TYPE GUIDE ==================== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>あなたに合う相談のかたち</h2>
+      <p>タイプ別に選べます。すべて匿名で利用できます。</p>
+    </div>
+    <div class="type-guide">
+      <div class="type-card">
+        <span class="icon">&#x1F4DE;</span>
+        <h3>電話で直接話したい</h3>
+        <p>ヴェルニ / ココナラ電話 / デスティニー</p>
+      </div>
+      <div class="type-card">
+        <span class="icon">&#x1F4AC;</span>
+        <h3>文字でじっくり相談したい</h3>
+        <p>ココナラ占い / ミラー / ブリランテ</p>
+      </div>
+      <div class="type-card">
+        <span class="icon">&#x1F381;</span>
+        <h3>まず無料で試したい</h3>
+        <p>ヴェルニ（4,000円分）/ ココナラ電話（30分）</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SERVICE CARDS ==================== -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>凛が選んだ占い相談 6選</h2>
+      <p>安心して使えると感じたサービスだけをまとめました</p>
+    </div>
+
+    <!-- ─── 1. ヴェルニ ─── -->
+    <div class="card pick">
+      <span class="card-badge">凛のイチオシ</span>
+      <div class="card-head"><h3>電話占いヴェルニ</h3></div>
+      <div class="card-tags">
+        <span>電話</span><span>チャット</span><span>創業20年</span>
+      </div>
+      <div class="card-price">口コミ45万件 ／ 占い師2,000名以上</div>
+      <div class="card-bonus">初回 4,000円分 無料ポイント</div>
+      <ul>
+        <li>創業20年、業界No.1の信頼と実績</li>
+        <li>復縁・音信不通の相談実績がとても豊富</li>
+        <li>45万件の口コミから、自分に合う占い師を探せる</li>
+        <li>プライバシーマーク取得で個人情報も安心</li>
+      </ul>
+      <div class="rin-comment">
+        迷ったら、まずここを試してみてほしいです。<br>
+        初回の無料ポイントだけでも十分に相談できるので、<br>
+        「ちょっと話を聞いてもらうだけ」でも大丈夫です。
+      </div>
+      <div class="text-center">
+        <a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A65POA+2H0Q+O8RR5" target="_blank" rel="noopener noreferrer">まずは無料ポイントで試してみる</a>
+      </div>
+    </div>
+
+    <!-- ─── 2. ココナラ電話占い ─── -->
+    <div class="card">
+      <div class="card-head"><h3>ココナラ電話占い</h3></div>
+      <div class="card-tags">
+        <span>電話</span><span>TVCM放映中</span><span>上場企業</span>
+      </div>
+      <div class="card-price">1分100円〜 ／ 満足度97%超</div>
+      <div class="card-bonus">初回 最大30分 無料</div>
+      <ul>
+        <li>全案件中いちばんお手頃な1分100円〜</li>
+        <li>初回最大30分無料で、じっくり話せる</li>
+        <li>テレビCMでおなじみ、上場企業が運営</li>
+        <li>レビューが豊富で占い師を選びやすい</li>
+      </ul>
+      <div class="rin-comment">
+        「聞いたことある名前」って、それだけで少し安心しますよね。<br>
+        1分100円からなので、初めての方にも試しやすいと思います。
+      </div>
+      <div class="text-center">
+        <a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A5KA2I+2PEO+C0B9V" target="_blank" rel="noopener noreferrer">30分無料で相談してみる</a>
+      </div>
+    </div>
+
+    <!-- ─── 3. デスティニー ─── -->
+    <div class="card">
+      <div class="card-head"><h3>電話占いデスティニー</h3></div>
+      <div class="card-tags">
+        <span>電話</span><span>チャット</span><span>業界最安値クラス</span>
+      </div>
+      <div class="card-price">1分189円（税込）〜 ／ 電話・チャット両対応</div>
+      <div class="card-bonus">無料お試し鑑定あり</div>
+      <ul>
+        <li>電話とチャット、そのときの気分で選べる</li>
+        <li>TV・雑誌で人気の有名占い師が在籍</li>
+        <li>業界最安値クラスの安心価格</li>
+        <li>無料お試し鑑定で雰囲気を確認できる</li>
+      </ul>
+      <div class="rin-comment">
+        「今日は話す元気がないけど、文字なら」という日もあると思います。<br>
+        電話とチャットを選べるのは、気持ちに余裕がない時にありがたいです。
+      </div>
+      <div class="text-center">
+        <a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A0ST8A+1SZG+60OXF" target="_blank" rel="noopener noreferrer">無料お試し鑑定を受けてみる</a>
+      </div>
+    </div>
+
+    <!-- ─── STORY 2 ─── -->
+    <div class="divider"></div>
+    <div class="story mb-m">
+      <span class="story-label">凛のはなし ─ 復縁に焦っていた頃のこと</span>
+      <p>
+        別れてから半年くらい経った頃、どうしても忘れられなくて、<br>
+        「復縁できる」と書いてある占いを手当たり次第に試しました。
+      </p>
+      <p>
+        「この方法なら絶対戻れます」という言葉に飛びついて、<br>
+        期待しては裏切られて、余計につらくなる。<br>
+        当たる占い師を探し回ること自体が、<strong>執着になっていた</strong>と気づいたのは、ずいぶん後のことでした。
+      </p>
+      <p>
+        本当に必要だったのは「復縁のテクニック」じゃなくて、<br>
+        <strong>自分の気持ちを、否定せずに聞いてもらうこと</strong>だった。
+      </p>
+      <p>
+        だから今、私は「当たる占い」ではなく<br>
+        「寄り添ってくれる占い」を選ぶようになりました。<br>
+        このページに載せたのも、そういう基準で選んだサービスです。
+      </p>
+    </div>
+
+    <!-- ─── 4. ココナラ占い（チャット） ─── -->
+    <div class="card">
+      <div class="card-head"><h3>ココナラ占い</h3></div>
+      <div class="card-tags">
+        <span>チャット</span><span>カウンセリングも可</span><span>完全非公開</span>
+      </div>
+      <div class="card-price">出品者により異なる ／ 1対1の非公開トークルーム</div>
+      <ul>
+        <li>完全非公開のチャット形式で、誰にも知られない</li>
+        <li>占いだけでなくカウンセリングや傾聴も選べる</li>
+        <li>会員登録はメールアドレスと生年月日だけ</li>
+        <li>相談内容が文字で残るから、あとで見返せる</li>
+      </ul>
+      <div class="rin-comment">
+        電話だと、泣いてしまってうまく話せないこともありますよね。<br>
+        文字で気持ちを整理しながら相談できるのは、私にとっても大きかったです。
+      </div>
+      <div class="text-center">
+        <a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=459YIT+DZOTN6+2PEO+1BQYPV" target="_blank" rel="noopener noreferrer">チャットで気軽に相談してみる</a>
+      </div>
+    </div>
+
+    <!-- ─── 5. ミラー（MIROR） ─── -->
+    <div class="card">
+      <div class="card-head"><h3>ミラー（MIROR）</h3></div>
+      <div class="card-tags">
+        <span>チャット</span><span>買い切り型</span><span>Instagramで話題</span>
+      </div>
+      <div class="card-price">1回1,500円〜の買い切り ／ 平均2,000文字以上の鑑定</div>
+      <ul>
+        <li>分数や文字数を気にしない買い切り価格</li>
+        <li>平均2,000文字以上の読み応えある鑑定</li>
+        <li>鑑定後に質問できるから、もやもやが残りにくい</li>
+        <li>LINE登録だけで始められる手軽さ</li>
+      </ul>
+      <div class="rin-comment">
+        「時間を気にしながら相談する」って、それだけで緊張しますよね。<br>
+        買い切りで、何度でも読み返せる鑑定は、お守りになるかもしれません。
+      </div>
+      <div class="text-center">
+        <a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A8JG3E+4PWE+BWVTE" target="_blank" rel="noopener noreferrer">LINEで簡単に始めてみる</a>
+      </div>
+    </div>
+
+    <!-- ─── 6. ブリランテ ─── -->
+    <div class="card">
+      <div class="card-head"><h3>チャット占いブリランテ</h3></div>
+      <div class="card-tags">
+        <span>チャット</span><span>24時間対応</span><span>履歴が残る</span>
+      </div>
+      <div class="card-price">低価格帯 ／ 24時間いつでも相談OK</div>
+      <div class="card-bonus">無料トライアル・初回割引あり</div>
+      <ul>
+        <li>深夜2時でも大丈夫。24時間チャットで相談できる</li>
+        <li>チャット履歴が残るから、大切な言葉を見返せる</li>
+        <li>送信前にじっくり言葉を整理できる安心感</li>
+        <li>LINE感覚で手軽に使える</li>
+      </ul>
+      <div class="rin-comment">
+        眠れない夜に、そのまま相談できる場所があるということ。<br>
+        それだけで、少しだけ気持ちが楽になるかもしれません。
+      </div>
+      <div class="text-center">
+        <a class="cta-btn" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A1E8U2+5SGG+5YZ75" target="_blank" rel="noopener noreferrer">試しに相談してみる</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== COMPARE SECTION ==================== -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>一覧で比較する</h2>
+      <p>すべてのサービスが匿名で利用できます</p>
+    </div>
+
+    <div class="compare-grid">
+
+      <!-- ヴェルニ -->
+      <div class="cmp-card cmp-pick">
+        <div class="cmp-name">電話占いヴェルニ <span class="cmp-rec">イチオシ</span></div>
+        <div class="cmp-details">
+          <span class="cmp-detail">形式：<strong>電話 / チャット</strong></span>
+          <span class="cmp-detail">初回：<strong>4,000円分 無料</strong></span>
+        </div>
+        <div class="cmp-for">迷ったらまずここ。復縁・音信不通の相談実績が豊富</div>
+        <div class="cmp-action">
+          <a class="cta-btn-sm" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A65POA+2H0Q+O8RR5" target="_blank" rel="noopener noreferrer">無料で試す</a>
+        </div>
+      </div>
+
+      <!-- ココナラ電話 -->
+      <div class="cmp-card">
+        <div class="cmp-name">ココナラ電話占い</div>
+        <div class="cmp-details">
+          <span class="cmp-detail">形式：<strong>電話</strong></span>
+          <span class="cmp-detail">最安：<strong>1分100円〜</strong></span>
+          <span class="cmp-detail">初回：<strong>最大30分 無料</strong></span>
+        </div>
+        <div class="cmp-for">安さ重視・じっくり長く話したい方に</div>
+        <div class="cmp-action">
+          <a class="cta-btn-sm" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A5KA2I+2PEO+C0B9V" target="_blank" rel="noopener noreferrer">30分無料で試す</a>
+        </div>
+      </div>
+
+      <!-- デスティニー -->
+      <div class="cmp-card">
+        <div class="cmp-name">電話占いデスティニー</div>
+        <div class="cmp-details">
+          <span class="cmp-detail">形式：<strong>電話 / チャット</strong></span>
+          <span class="cmp-detail">最安：<strong>1分189円〜</strong></span>
+          <span class="cmp-detail">初回：<strong>無料お試し</strong></span>
+        </div>
+        <div class="cmp-for">電話もチャットも気分で選びたい方に</div>
+        <div class="cmp-action">
+          <a class="cta-btn-sm" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A0ST8A+1SZG+60OXF" target="_blank" rel="noopener noreferrer">無料で試す</a>
+        </div>
+      </div>
+
+      <!-- ココナラ占い -->
+      <div class="cmp-card">
+        <div class="cmp-name">ココナラ占い</div>
+        <div class="cmp-details">
+          <span class="cmp-detail">形式：<strong>チャット</strong></span>
+          <span class="cmp-detail">価格：<strong>出品者による</strong></span>
+        </div>
+        <div class="cmp-for">電話が苦手・文字で気持ちを整理したい方に</div>
+        <div class="cmp-action">
+          <a class="cta-btn-sm" href="https://px.a8.net/svt/ejp?a8mat=459YIT+DZOTN6+2PEO+1BQYPV" target="_blank" rel="noopener noreferrer">チャットで相談</a>
+        </div>
+      </div>
+
+      <!-- ミラー -->
+      <div class="cmp-card">
+        <div class="cmp-name">ミラー（MIROR）</div>
+        <div class="cmp-details">
+          <span class="cmp-detail">形式：<strong>チャット</strong></span>
+          <span class="cmp-detail">価格：<strong>1回1,500円〜 買い切り</strong></span>
+        </div>
+        <div class="cmp-for">時間を気にせず、じっくり読み返したい方に</div>
+        <div class="cmp-action">
+          <a class="cta-btn-sm" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A8JG3E+4PWE+BWVTE" target="_blank" rel="noopener noreferrer">LINEで始める</a>
+        </div>
+      </div>
+
+      <!-- ブリランテ -->
+      <div class="cmp-card">
+        <div class="cmp-name">チャット占いブリランテ</div>
+        <div class="cmp-details">
+          <span class="cmp-detail">形式：<strong>チャット</strong></span>
+          <span class="cmp-detail">価格：<strong>低価格帯</strong></span>
+          <span class="cmp-detail">初回：<strong>無料トライアル</strong></span>
+        </div>
+        <div class="cmp-for">深夜でもOK。24時間いつでも相談したい方に</div>
+        <div class="cmp-action">
+          <a class="cta-btn-sm" href="https://px.a8.net/svt/ejp?a8mat=4AX8OF+A1E8U2+5SGG+5YZ75" target="_blank" rel="noopener noreferrer">試しに相談</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== STORY 3 ==================== -->
+<section>
+  <div class="wrap">
+    <div class="story">
+      <span class="story-label">凛のはなし ─ 相談して変わったこと</span>
+      <p>
+        あるとき、占い師さんにこう言われました。
+      </p>
+      <p>
+        <strong>「忘れなくていいですよ。<br>
+        その気持ちは、あなたが本気で人を愛せる証拠だから。」</strong>
+      </p>
+      <p>
+        断定されなかったから、救われました。<br>
+        「こうしなさい」と言われていたら、きっと心を閉じていたと思います。
+      </p>
+      <p>
+        「復縁できます」とも「諦めなさい」とも言わず、<br>
+        ただ<strong>「あなたの気持ちは間違っていない」</strong>と、<br>
+        静かに寄り添ってくれた。
+      </p>
+      <p>
+        その日から少しだけ、<br>
+        ひとりの時間が怖くなくなりました。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CLOSING ==================== -->
+<section class="closing">
+  <div class="wrap">
+    <p>
+      どのサービスが合うかは、人それぞれだと思います。
+    </p>
+    <p>
+      大切なのは、ひとりで抱え込まないこと。<br>
+      誰かに話すだけで、少し楽になれることもあります。
+    </p>
+    <p>
+      この記事が、あなたの日々に<br>
+      小さな灯りになれたら嬉しいです。
+    </p>
+    <div class="sig">凛 -rin-</div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="sns">
+    <a href="#">X（Twitter）</a>
+    <a href="#">Instagram</a>
+    <a href="#">Threads</a>
+  </div>
+  <p class="disclaimer">
+    ※ 本ページはアフィリエイト広告を含みます。各サービスの詳細は公式サイトをご確認ください。<br>
+    ※ 掲載情報は2026年2月時点のものです。料金・特典は変更される場合があります。<br>
+    ※ 個人の感想であり、効果を保証するものではありません。<br>
+    ※ 占いは娯楽の範囲でお楽しみください。医療・法律の相談は専門機関へ。
+  </p>
+</footer>
+
+</body>
+</html>
